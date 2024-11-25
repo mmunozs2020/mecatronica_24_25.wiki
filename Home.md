@@ -2,7 +2,7 @@
 
 Bienvenidos a la wiki del repositorio de este proyecto. Aquí iré actualizando toda la información y desarrollos del proyecto principal y aquellos pequeños "micro-proyectos" que tengo pensado desarrollar de cara a la asignatura de Mecatrónica en el curso 2024-2025
 
-
+![imagen-portada](https://github.com/mmunozs2020/mecatronica_24_25/blob/main/media/imagen_portada.png)
 
 ## Objetivos del repositorio
 
